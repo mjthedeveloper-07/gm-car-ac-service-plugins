@@ -199,7 +199,7 @@ Hard rules for all generated copy:
 
 ## Competitor Set To Track Near Ambattur
 
-Accessible web search did not reliably expose verified named Google Maps competitors. Do not invent names. Track and verify these competitor types in Google Maps, Instagram, and local directories within Ambattur, Kallikuppam, Padi, Korattur, Mogappair, Avadi, and Anna Nagar:
+Accessible web search did not reliably expose verified named Google Maps competitors. Do not invent names. Track and verify these competitor types in Google Maps, Instagram, and local directories within Surapet, Ambattur, Padi, Korattur, Mogappair, Avadi, and Anna Nagar:
 
 - Independent car AC specialists
 - General car service garages
@@ -217,7 +217,7 @@ For each competitor, capture name, distance from shop, Google rating, review cou
 - Google Business Profile: daily/weekly service posts, review replies, service-category completeness, Q&A, local photos handled outside plugin assets, and call/WhatsApp tracking.
 - Instagram `@gmcaracservice`: Reels for AC not cooling, gas filling leak checks, oil/filter maintenance, before-after proof, training workshop clips, founder authority, and customer FAQs.
 - WhatsApp: click-to-WhatsApp ads, missed-call recovery, estimate flows, pickup/drop scheduling, post-service review requests, and reactivation.
-- Local SEO: pages for Ambattur, Kallikuppam, Avadi, Padi, Korattur, Mogappair, Anna Nagar, Kolathur, Villivakkam, Thirumangalam, and Chennai-wide terms.
+- Local SEO: pages for Surapet, Ambattur, Avadi, Padi, Korattur, Mogappair, Anna Nagar, Kolathur, Villivakkam, Thirumangalam, and Chennai-wide terms.
 - Paid ads: Meta local awareness, Google Search for urgent A/C intent, retargeting for site visitors and Instagram engagers, and workshop enrollment campaigns.
 - Fleet outreach: taxi stands, delivery fleets, school buses, vans, used-car dealers, rental operators, garages, and logistics businesses.
 - Referral and retention: care plan upsell, 30/90/180-day reminders, review request, mechanic referral, fleet monthly check, and workshop alumni referral.

@@ -8,7 +8,7 @@ Source: https://gmcaracservice.com/
 - Marketplace publisher: GM Car AC Service
 - Founder: Manigandan G
 - Positioning: Chennai's diagnostic-first car A/C and general service workshop
-- Location: 12A, Gangai Amman Kovil Street, Kallikuppam, Ambattur, Chennai 600053
+- Location: 247, Sivaprakasam Nagar Main Rd, Surapet, Chennai 600066
 - Hours: Monday to Saturday, 10 AM to 8 PM
 
 ## Contact

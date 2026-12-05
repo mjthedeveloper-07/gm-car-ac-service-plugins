@@ -20,7 +20,7 @@ The operating target is INR 10 crore annual revenue through service bookings, hi
 ## Verified Local Context
 
 - GM Car A/C Service operates in Ambattur, Chennai.
-- Kallikuppam is a locality in Ambattur and is close to Villivakkam, Korattur, Anna Nagar, Madhavaram, Puzhal, Padi, and Avadi.
+- The one workshop is in Surapet, Chennai 600066. It is close to Puzhal, Red Hills, Kolathur, Madhavaram, Ambattur, Padi and Avadi.
 - Ambattur is part of Chennai's industrial and auto belt, creating strong B2B opportunity for fleet, commercial vehicle, and employee vehicle maintenance.
 - Instagram handle to grow: `@gmcaracservice`.
 
@@ -63,7 +63,7 @@ The operating target is INR 10 crore annual revenue through service bookings, hi
 
 Accessible web search did not provide enough reliable named Google Maps competitor listings to include shop names without risk of hallucination. Treat competitor naming as a live Google Maps/Instagram task.
 
-Track these competitor types within Ambattur, Kallikuppam, Padi, Korattur, Mogappair, Avadi, Anna Nagar, and nearby Chennai areas:
+Track these competitor types within Surapet, Ambattur, Padi, Korattur, Mogappair, Avadi, Anna Nagar, and nearby Chennai areas:
 
 - Independent car AC specialists
 - General car service garages
@@ -85,7 +85,7 @@ Search Google Maps and Instagram for:
 - general car service Ambattur
 - oil change Ambattur
 - brake service Ambattur
-- car service near Kallikuppam
+- car service near Surapet
 - car AC service Padi
 - car AC service Korattur
 - car AC service Avadi
@@ -160,7 +160,7 @@ Priority: high for sustained organic lead flow.
 Build pages and posts by area and service:
 
 - Ambattur car AC service
-- Kallikuppam car AC service
+- Surapet car AC service
 - Avadi car AC gas filling
 - Padi car electrical service
 - Korattur car AC repair
@@ -210,7 +210,7 @@ Week 1:
 Week 2:
 
 - Launch Instagram Reels series for A/C and electrical diagnostics.
-- Create local SEO outlines for Ambattur, Kallikuppam, Avadi, Padi, and Korattur.
+- Create local SEO outlines for Surapet, Ambattur, Avadi, Padi, and Korattur.
 - Start fleet list building.
 
 Week 3:

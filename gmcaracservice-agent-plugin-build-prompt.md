@@ -1,6 +1,6 @@
 # Detailed Build Prompt: GM Car A/C Service Agent, Skill, Plugin, and MCP System
 
-> **Historical, 2026-10-30.** GM now sells car A/C and general service only, and +91 8889360888 is the public number. Electrical, battery and price content below is out of date. Do not use it.
+> **Historical, 2026-10-30.** This note is superseded: GM also does electrical, battery, brake and suspension work (owner, 2026-12-06). +91 8889360888 is the public number. Electrical, battery and price content below is out of date. Do not use it.
 
 You are a senior Codex plugin architect and AI agent systems builder. Analyze and use the GM Car A/C Service website and existing local workspace to create a complete, free-first agent marketplace/plugin system for GM Car A/C Service.
 

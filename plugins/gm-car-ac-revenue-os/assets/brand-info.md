@@ -60,7 +60,7 @@ Four service categories — the definitive list. Never invent a fifth.
 2. **Car General Service** — periodic maintenance, inspection, brake, suspension, clutch, coolant and fluid checks. Quoted after the free checkup.
 4. **Car Oil Service** — engine oil and oil-filter replacement at the service interval, oil grade confirmed before the job — call for quote
 
-- **Fleet servicing** — the same three categories for taxis, delivery fleets, school buses, vans, coaches, dealers and logistics operators, under contract with monthly statements
+- **Fleet servicing** — the same four categories for taxis, delivery fleets, school buses, vans, coaches, dealers and logistics operators, under contract with monthly statements
 - **Book — GM Car A/C Service Manual:** ₹799 Premium Digital PDF (e-book) · ₹1,299 Premium Hardcover with free delivery. Single title, sold via `shop-ac-books.html`
 - **Books** — ₹799 e-book, ₹1,299 hardcover, ₹249 *Cold Again*
 - **Training** — ₹52,999 3-day starter workshop; ₹52,999 flagship course

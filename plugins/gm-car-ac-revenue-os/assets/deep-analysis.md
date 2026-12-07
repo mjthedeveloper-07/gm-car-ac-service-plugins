@@ -1,6 +1,6 @@
 # GM Car A/C Service Deep Analysis
 
-> **Historical, 2026-10-30.** GM now sells car A/C and general service only, and +91 8889360888 is the public number. Electrical, battery and price content below is out of date. Do not use it.
+> **Historical, 2026-10-30.** This note is superseded: GM also does electrical, battery, brake and suspension work (owner, 2026-12-06). +91 8889360888 is the public number. Electrical, battery and price content below is out of date. Do not use it.
 
 ## Scope
 

@@ -69,22 +69,23 @@ Never present these as GM's own numbers. Use them to judge whether a GM number i
 
 ## Service Pillars
 
-GM sells three service categories. This is the definitive list — never invent a fourth, and never
+GM sells four service categories. This is the definitive list — never invent a fifth, and never
 fold oil service back into general service.
 
-Not offered (owner, 2026-10-30): electrical repairs, battery, towing, breakdown, engine or gearbox repair, clutch, brake and suspension repair, tyres, denting, painting, accident repair, windshield, independent spare-parts sales. "Free 30-point A/C and electrical checkup" keeps its name and is an inspection.
+Not offered (owner, 2026-11-13, confirmed 2026-12-06): breakdown or roadside help, towing, body work, tyres. Clutch, gearbox, engine overhaul, windshield and parts-only sales are neither claimed nor denied. "Free 30-point A/C and electrical checkup" keeps its name and is an inspection.
 
 - Car A/C service: car AC repair, AC gas filling, leak check, compressor diagnosis and repair, condenser replacement, cooling coil service, evaporator, filter, blower and relay checks, bus AC, commercial vehicle AC.
 - Car general service: periodic general service, inspection, air and diesel filter replacement, and brake, suspension, clutch, coolant and fluid inspection.
 - Car oil service: engine oil and oil-filter replacement at the service interval, with the oil grade and work confirmed before the job begins.
+- Electrical, battery, brake and suspension: car electrical diagnosis and repair, battery testing and replacement, brake inspection and repair, suspension inspection and repair.
 
 ## Income Sources
 
 Every rupee GM earns comes from one of these. Canonical definitions live in the GM vault at
 `05-GROWTH-OPS-SOPS/GM-GROWTH-OS/REVENUE-DEFINITIONS-SOURCE-OF-TRUTH.md`.
 
-- The three service categories above, sold retail to walk-in customers. Revenue stream `retail`.
-- Fleet servicing: the same three categories for taxis, delivery fleets, school buses, vans, tourist coaches, used-car dealers and logistics operators, on contract with monthly statements. Revenue stream `fleet`.
+- The four service categories above, sold retail to walk-in customers. Revenue stream `retail`.
+- Fleet servicing: the same four categories for taxis, delivery fleets, school buses, vans, tourist coaches, used-car dealers and logistics operators, on contract with monthly statements. Revenue stream `fleet`.
 - Care plans and AMC subscriptions. Revenue stream `care_plan`.
 - Training: the ₹52,999 three-day starter workshop and the ₹52,999 flagship course. Revenue stream `training`.
 - Books — two separate product lines, both live. Revenue stream `digital`:

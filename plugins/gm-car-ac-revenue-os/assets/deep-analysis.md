@@ -19,7 +19,7 @@ The operating target is INR 10 crore annual revenue through service bookings, hi
 
 ## Verified Local Context
 
-- GM Car A/C Service operates in Ambattur, Chennai.
+- GM Car A/C Service operates from one workshop in Surapet, Chennai.
 - The one workshop is in Surapet, Chennai 600066. It is close to Puzhal, Red Hills, Kolathur, Madhavaram, Ambattur, Padi and Avadi.
 - Ambattur is part of Chennai's industrial and auto belt, creating strong B2B opportunity for fleet, commercial vehicle, and employee vehicle maintenance.
 - Instagram handle to grow: `@gmcaracservice`.

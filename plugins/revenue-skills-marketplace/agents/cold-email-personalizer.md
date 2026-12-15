@@ -65,7 +65,7 @@ Use this when creating outreach for gmcaracservice.com.
 ## Business Snapshot
 
 - Business: GM Car A/C Service
-- Location: Ambattur, Chennai
+- Location: Surapet, Chennai
 - Core services: car AC service and repair, general car service, engine oil change, oil filter replacement, diesel filter replacement, air filter replacement
 - Proof: independent multibrand workshop, founded 2019, founder-led. Never state a rating, a review count or a vehicle count — invite the customer to read the Google reviews
 - CTA: call or WhatsApp +91 8889360888

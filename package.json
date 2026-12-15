@@ -1,7 +1,7 @@
 {
   "name": "gmcaracservice-mcp",
   "version": "1.0.0",
-  "description": "Downloadable AI plugin and skill bundles for GM Car A/C Service, Ambattur, Chennai.",
+  "description": "Downloadable AI plugin and skill bundles for GM Car A/C Service, Surapet, Chennai.",
   "main": "index.js",
   "type": "module",
   "bin": {

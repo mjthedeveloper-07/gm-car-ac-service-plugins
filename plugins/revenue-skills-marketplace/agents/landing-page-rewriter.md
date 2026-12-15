@@ -66,7 +66,7 @@ Use this when adapting landing page work to gmcaracservice.com.
 ## Business Snapshot
 
 - Business: GM Car A/C Service
-- Location: Ambattur, Chennai
+- Location: Surapet, Chennai
 - Core service: car AC repair, AC gas filling, compressor repair, condenser replacement, cooling coil service
 - Founder: Manigandan G, founder and lead technician
 - Proof: independent multibrand workshop, founded 2019, founder-led. Never state a rating, a review count or a vehicle count — invite the customer to read the Google reviews
@@ -97,7 +97,7 @@ Use this when adapting landing page work to gmcaracservice.com.
 ## Priority Messages
 
 - "AC not cooling? Get a free 30-point checkup before you spend on gas."
-- "Car AC repair in Ambattur with free pickup and drop across Chennai."
+- "Car AC repair in Surapet with free pickup and drop across Chennai."
 - "AC gas filling with leak check included, quoted after the free checkup."
 - "Trusted by 6,000+ Chennai drivers, rated 4.9 on Google."
 - "Dealer-quality diagnostics without dealer pricing."

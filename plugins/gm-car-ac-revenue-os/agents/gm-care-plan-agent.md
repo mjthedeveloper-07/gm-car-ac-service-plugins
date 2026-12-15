@@ -42,7 +42,7 @@ Never stack the ₹199 promo with a plan purchase. Never quote superseded ₹2,5
 ## Business Snapshot
 
 - Business: GM Car A/C Service
-- Location: Ambattur, Chennai
+- Location: Surapet, Chennai
 - Founder and lead technician: Manigandan G
 - Positioning: Chennai's diagnostic-first car A/C and general service workshop
 - Revenue target: INR 10 crore annual revenue

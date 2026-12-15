@@ -103,22 +103,38 @@ function installMcpServer() {
   console.log('Successfully installed gmcaracservice-mcp into Claude Desktop config!');
   console.log('Please restart Claude Desktop for the changes to take effect.');
 
-  // Write .mcp.json locally for Claude Code
+  // Add the server to .mcp.json in this folder for Claude Code, keeping any
+  // servers that are already configured there.
   const localMcpPath = join(process.cwd(), '.mcp.json');
-  const localMcpConfig = {
-    mcpServers: {
-      'gmcaracservice-mcp': {
-        command: 'npx',
-        args: [
-          '-y',
-          'github:mjthedeveloper-07/gm-car-ac-service-plugins'
-        ]
-      }
+  let localMcpConfig = {};
+  let localMcpReadable = true;
+  if (fs.existsSync(localMcpPath)) {
+    try {
+      localMcpConfig = JSON.parse(fs.readFileSync(localMcpPath, 'utf-8'));
+    } catch (e) {
+      localMcpReadable = false;
+      console.error(`\nCould not read the existing ${localMcpPath}, so it was left unchanged:`, e.message);
+      console.error('Fix or remove that file, then run --install again to add gmcaracservice-mcp for Claude Code.');
     }
-  };
-  fs.writeFileSync(localMcpPath, JSON.stringify(localMcpConfig, null, 2), 'utf-8');
-  console.log('\nSuccessfully created local .mcp.json for Claude Code!');
-  console.log('Claude Code will automatically load these tools in this directory.');
+  }
+  if (localMcpReadable) {
+    if (!localMcpConfig || typeof localMcpConfig !== 'object' || Array.isArray(localMcpConfig)) {
+      localMcpConfig = {};
+    }
+    if (!localMcpConfig.mcpServers || typeof localMcpConfig.mcpServers !== 'object') {
+      localMcpConfig.mcpServers = {};
+    }
+    localMcpConfig.mcpServers['gmcaracservice-mcp'] = {
+      command: 'npx',
+      args: [
+        '-y',
+        'github:mjthedeveloper-07/gm-car-ac-service-plugins'
+      ]
+    };
+    fs.writeFileSync(localMcpPath, JSON.stringify(localMcpConfig, null, 2), 'utf-8');
+    console.log('\nAdded gmcaracservice-mcp to the local .mcp.json for Claude Code.');
+    console.log('Claude Code will automatically load these tools in this directory.');
+  }
 
   // Copy skills and plugins to the global customizations root (~/.gemini/config) for local agents
   const globalCustomizationsRoot = join(home, '.gemini', 'config');

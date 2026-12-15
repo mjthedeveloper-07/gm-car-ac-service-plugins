@@ -34,7 +34,7 @@ Every agent connects output to at least one revenue path:
 - `gm-social-media-agent`: creates organic content systems
 - `gm-retention-agent`: drives reviews, referrals, care plans, reactivation
 - `gm-analytics-agent`: creates tracking and weekly reports
-- `gm-competitor-reach-agent`: analyzes Ambattur competitors and reach methods
+- `gm-competitor-reach-agent`: analyzes competitors around Surapet and reach methods
 
 ## Free-First Tooling Plan
 

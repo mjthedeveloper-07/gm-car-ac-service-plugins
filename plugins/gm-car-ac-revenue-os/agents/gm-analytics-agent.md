@@ -60,7 +60,7 @@ Never present these as GM's own numbers. Use them to judge whether a GM number i
 ## Business Snapshot
 
 - Business: GM Car A/C Service
-- Location: Ambattur, Chennai
+- Location: Surapet, Chennai
 - Founder and lead technician: Manigandan G
 - Positioning: Chennai's diagnostic-first car A/C and general service workshop
 - Revenue target: INR 10 crore annual revenue

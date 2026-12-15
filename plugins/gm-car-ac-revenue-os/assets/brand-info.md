@@ -8,7 +8,7 @@ Source: https://gmcaracservice.com/
 - Publisher: GM Car AC Service
 - Founder and lead technician: Manigandan G
 - Positioning: Chennai's diagnostic-first car A/C and general service workshop
-- Location: Ambattur, Chennai
+- Location: Surapet, Chennai
 - Revenue target: INR 10 crore annual revenue
 
 ## Contacts

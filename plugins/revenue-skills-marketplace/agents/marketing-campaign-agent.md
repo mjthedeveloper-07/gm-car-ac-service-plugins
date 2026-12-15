@@ -47,7 +47,7 @@ Avoid generic strategy. Every recommendation must connect to a buyer trigger, a 
 ## Business
 
 - Brand: GM Car A/C Service
-- Location: Ambattur, Chennai
+- Location: Surapet, Chennai
 - CTA: call or WhatsApp +91 8889360888
 - Proof: independent multibrand workshop, founded 2019, founder-led. Never state a rating, a review count or a vehicle count — invite the customer to read the Google reviews
 - Convenience: free pickup and drop across Chennai

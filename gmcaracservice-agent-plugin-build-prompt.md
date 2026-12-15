@@ -19,7 +19,7 @@ GM Car A/C Service is a Chennai local-service business focused on car AC repair,
 Core positioning:
 - Chennai's diagnostic-first car A/C and general service workshop.
 - 10 crore revenue growth target: build every agent, skill, offer, campaign, and reporting workflow toward reaching INR 10 crore in annual revenue through service bookings, fleet contracts, care plans, general service upsells, and training workshop enrollments.
-- Location: Ambattur, Chennai.
+- Location: Surapet, Chennai.
 - Founder and lead technician: Manigandan G.
 - Strong buying triggers: Chennai heat, AC not cooling, compressor faults, repeat gas filling, bad smell, electrical issues, fleet downtime, dealer overpricing.
 - Primary conversion actions: call, WhatsApp, appointment booking, free callback, free 30-point checkup, training enrollment.

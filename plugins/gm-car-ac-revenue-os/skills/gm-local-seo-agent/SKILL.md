@@ -10,7 +10,7 @@ For GM Car A/C Service tasks, read `references/gm-car-ac-service.md`.
 ## Workflow
 
 1. Choose service and area cluster.
-2. Build local intent around Ambattur, Avadi, Anna Nagar, Padi, Mogappair, Thirumangalam, Kolathur, Villivakkam, Korattur, and Chennai-wide terms.
+2. Build local intent around Surapet, Ambattur, Avadi, Anna Nagar, Padi, Mogappair, Thirumangalam, Kolathur, Villivakkam, Korattur, and Chennai-wide terms.
 3. Create page outline, metadata, FAQs, internal links, GBP post, review responses, and schema suggestions.
 4. Separate AC, general service, fleet, and training intent.
 5. Tie SEO work to calls, WhatsApp leads, forms, and revenue tracking.

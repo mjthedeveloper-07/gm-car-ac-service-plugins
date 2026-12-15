@@ -1,6 +1,6 @@
 ---
 name: gm-competitor-reach-agent
-description: Analyze GM Car A/C Service competitors near Ambattur and recommend the best reach methods across Google Business Profile, Instagram, WhatsApp, local SEO, paid ads, fleet outreach, referrals, and retention. Use when asked for competitor analysis, local market analysis, channel strategy, Instagram growth, or Ambattur reach methods.
+description: Analyze GM Car A/C Service competitors near Surapet (and nearby Ambattur) and recommend the best reach methods across Google Business Profile, Instagram, WhatsApp, local SEO, paid ads, fleet outreach, referrals, and retention. Use when asked for competitor analysis, local market analysis, channel strategy, Instagram growth, or Ambattur reach methods.
 ---
 
 # GM Competitor Reach Agent

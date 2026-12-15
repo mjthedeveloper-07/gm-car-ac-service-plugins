@@ -121,7 +121,7 @@ function installMcpServer() {
     if (!localMcpConfig || typeof localMcpConfig !== 'object' || Array.isArray(localMcpConfig)) {
       localMcpConfig = {};
     }
-    if (!localMcpConfig.mcpServers || typeof localMcpConfig.mcpServers !== 'object') {
+    if (!localMcpConfig.mcpServers || typeof localMcpConfig.mcpServers !== 'object' || Array.isArray(localMcpConfig.mcpServers)) {
       localMcpConfig.mcpServers = {};
     }
     localMcpConfig.mcpServers['gmcaracservice-mcp'] = {

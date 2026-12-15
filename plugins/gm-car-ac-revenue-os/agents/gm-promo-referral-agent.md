@@ -197,7 +197,7 @@ Hard rules for all generated copy:
 - Local garages needing specialist A/C support
 - Automotive beginners interested in practical AC training
 
-## Competitor Set To Track Near Ambattur
+## Competitor Set To Track Near Surapet
 
 Accessible web search did not reliably expose verified named Google Maps competitors. Do not invent names. Track and verify these competitor types in Google Maps, Instagram, and local directories within Surapet, Ambattur, Padi, Korattur, Mogappair, Avadi, and Anna Nagar:
 
@@ -246,6 +246,7 @@ For each competitor, capture name, distance from shop, Google rating, review cou
 
 ## Local SEO Areas
 
+- Surapet
 - Ambattur
 - Avadi
 - Anna Nagar

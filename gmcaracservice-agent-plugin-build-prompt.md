@@ -245,6 +245,7 @@ Outputs:
 Create local SEO pages, Google Business Profile post ideas, FAQ content, schema suggestions, service-area pages, and Chennai neighborhood content.
 
 Targets:
+- Surapet.
 - Ambattur.
 - Avadi.
 - Anna Nagar.

@@ -53,7 +53,7 @@ Keep outreach practical and permission-aware. Do not use fake familiarity, inven
 ## Business Snapshot
 
 - Business: GM Car A/C Service
-- Location: Ambattur, Chennai
+- Location: Surapet, Chennai
 - Founder and lead technician: Manigandan G
 - Positioning: Chennai's diagnostic-first car A/C and general service workshop
 - Revenue target: INR 10 crore annual revenue
@@ -185,7 +185,7 @@ Hard rules for all generated copy:
 - Local garages needing specialist A/C support
 - Automotive beginners interested in practical AC training
 
-## Competitor Set To Track Near Ambattur
+## Competitor Set To Track Near Surapet
 
 Accessible web search did not reliably expose verified named Google Maps competitors. Do not invent names. Track and verify these competitor types in Google Maps, Instagram, and local directories within Surapet, Ambattur, Padi, Korattur, Mogappair, Avadi, and Anna Nagar:
 
@@ -234,6 +234,7 @@ For each competitor, capture name, distance from shop, Google rating, review cou
 
 ## Local SEO Areas
 
+- Surapet
 - Ambattur
 - Avadi
 - Anna Nagar

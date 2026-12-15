@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "GM Car AC Revenue OS",
     "shortDescription": "Free-first GM revenue control center.",
-    "longDescription": "A Codex-compatible AI revenue operating system for GM Car A/C Service in Ambattur, Chennai. It coordinates A/C service growth, general servicing, competitor tracking, offers, ads, landing pages, WhatsApp sales, call scripts, local SEO, fleet outreach, Instagram content for @gmcaracservice, retention, analytics, and the INR 10 crore annual revenue target.",
+    "longDescription": "A Codex-compatible AI revenue operating system for GM Car A/C Service in Surapet, Chennai. It coordinates A/C service growth, general servicing, competitor tracking, offers, ads, landing pages, WhatsApp sales, call scripts, local SEO, fleet outreach, Instagram content for @gmcaracservice, retention, analytics, and the INR 10 crore annual revenue target.",
     "developerName": "GM Car AC Service",
     "category": "Productivity",
     "capabilities": [
@@ -32,7 +32,7 @@
     "websiteURL": "https://gmcaracservice.com/",
     "defaultPrompt": [
       "Use $gm-car-ac-growth-orchestrator to grow GM leads and bookings.",
-      "Use $gm-competitor-reach-agent to analyze Ambattur competitors.",
+      "Use $gm-competitor-reach-agent to analyze competitors around Surapet.",
       "Use $gm-social-media-agent to plan Instagram content."
     ],
     "brandColor": "#0D1F3C",
